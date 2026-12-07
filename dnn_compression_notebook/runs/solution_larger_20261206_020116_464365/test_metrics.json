@@ -1,0 +1,8 @@
+{
+  "checkpoint": "C:\\Users\\li1971\\Desktop\\ProjectB\\Project_B_Starter_Code\\Project_B\\dnn_compression_notebook\\runs\\sweep_0.0_20261206_023731_700437\\best.pt",
+  "mse": 0.0009146133161266334,
+  "psnr": 31.560044288635254,
+  "ssim": 0.9112105742096901,
+  "estimated_bpp": 2.0,
+  "loss": 0.0009146133161266334
+}

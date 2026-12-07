@@ -1,0 +1,29 @@
+[
+  {
+    "rate_weight": 0.0,
+    "checkpoint": "C:\\Users\\li1971\\Desktop\\ProjectB\\Project_B_Starter_Code\\Project_B\\dnn_compression_notebook\\runs\\sweep_0.0_20261206_023731_700437\\best.pt",
+    "mse": 0.0009573693823767826,
+    "psnr": 31.60624599456787,
+    "ssim": 0.9119927287101746,
+    "estimated_bpp": 2.0,
+    "loss": 0.0009573693823767826
+  },
+  {
+    "rate_weight": 0.001,
+    "checkpoint": "C:\\Users\\li1971\\Desktop\\ProjectB\\Project_B_Starter_Code\\Project_B\\dnn_compression_notebook\\runs\\sweep_0.001_20261206_023951_248939\\best.pt",
+    "mse": 0.0009975037100957707,
+    "psnr": 31.607961654663086,
+    "ssim": 0.9110003262758255,
+    "estimated_bpp": 1.9143047332763672,
+    "loss": 0.0029118084433721377
+  },
+  {
+    "rate_weight": 0.01,
+    "checkpoint": "C:\\Users\\li1971\\Desktop\\ProjectB\\Project_B_Starter_Code\\Project_B\\dnn_compression_notebook\\runs\\sweep_0.01_20261206_024209_693602\\best.pt",
+    "mse": 0.0012178457109257579,
+    "psnr": 30.401606559753418,
+    "ssim": 0.8970736265182495,
+    "estimated_bpp": 1.8503828644752502,
+    "loss": 0.01972167435567826
+  }
+]
